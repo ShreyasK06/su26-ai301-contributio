@@ -1,11 +1,11 @@
-Contribution [#]: [Issue Title]
+Contribution [#1127]: [docs/WIP/Tutorial_DiscordMERLIN.ipynb is outdated]
 Contribution Number: [1 / 2 / 3]  
-Student: [Your Name]  
-Issue: [GitHub issue link]  
-Status: [Phase I / Phase II / Phase III / Phase IV] [In Progress / Complete]
+Student: [Shreyas Kakkar]  
+Issue: [https://github.com/stumpy-dev/stumpy/issues/1127]  
+Status: [Phase I (current)/ Phase II / Phase III / Phase IV] [In Progress / Complete]
 ---
 Why I Chose This Issue
-[1-2 paragraphs explaining why this issue interests you, how it matches your skills/learning goals, what you hope to learn]
+STUMPY is a Python library for time series analysis, which is directly relevant to both your machining sensor research and your stock prediction project. The issue involves updating a broken tutorial notebook for MERLIN, a time series anomaly detection algorithm, where the dataset it loads no longer exists and a core API function now returns 4 values instead of 3. Fixing it requires finding a replacement dataset, updating the broken code, and running the notebook end-to-end — all very manageable without needing deep knowledge of the underlying algorithm. It's a well-scoped, real contribution to an actively maintained ML library that aligns with your background and gives you a clean PR to point to.
 ---
 Understanding the Issue
 Problem Description
